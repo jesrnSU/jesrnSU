@@ -6,5 +6,5 @@ Hi, I’m @jesrnSU
 - Studying for AI-200 Cert and learning virtualization (docker, containers etc...).
 
 Recommended literature: 
-  (1) Operating Systems: Three Easy Pieces
-  (2)
+  - Operating Systems: Three Easy Pieces
+  - 
